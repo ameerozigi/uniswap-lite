@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Uniswap Lite (Minimal)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.11.1/dist/ethers.umd.min.js"></script>
+  <script src="./config.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Uniswap Lite</h1>
+    <button id="connect">Connect Wallet</button>
+
+    <section>
+      <h2>Pool</h2>
+      <div id="reserves">Reserves: ...</div>
+    </section>
+
+    <section>
+      <h2>Add Liquidity</h2>
+      <input id="amtA" placeholder="Amount A (TKA)" />
+      <input id="amtB" placeholder="Amount B (TKB)" />
+      <button id="approveA">Approve A</button>
+      <button id="approveB">Approve B</button>
+      <button id="add">Add Liquidity</button>
+    </section>
+
+    <section>
+      <h2>Swap</h2>
+      <input id="swapAmt" placeholder="Amount In" />
+      <button id="quoteAB">Quote A→B</button>
+      <button id="quoteBA">Quote B→A</button>
+      <div id="quote">Quote: ...</div>
+      <button id="swapAB">Swap A→B</button>
+      <button id="swapBA">Swap B→A</button>
+    </section>
+  </div>
+
+  <script src="./LiquidityPoolABI.json" type="application/json" id="poolABI"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
